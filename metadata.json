@@ -1,0 +1,6 @@
+{
+  "name": "Happy Royal",
+  "description": "Official Happy Royal business website with executive leadership profiles, contact enquiries, Supabase database integration, and secure Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
